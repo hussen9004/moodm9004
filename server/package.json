@@ -1,0 +1,16 @@
+{
+  "name": "najm-modem-gemini-server",
+  "version": "1.0.0",
+  "description": "Gemini API backend for Najm Modem (مودم نجم) using @google/genai Interactions API",
+  "type": "module",
+  "main": "src/index.mjs",
+  "scripts": {
+    "start": "node src/index.mjs",
+    "check": "node --check src/index.mjs"
+  },
+  "dependencies": {
+    "@google/genai": "^3.5.0",
+    "cors": "^2.8.5",
+    "express": "^4.21.2"
+  }
+}
